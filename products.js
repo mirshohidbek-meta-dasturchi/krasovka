@@ -1,0 +1,31 @@
+// Narxlar NAMUNA: o'zingiznikiga almashtiring. [rasmlar, nom, brend, toifa, narx, tavsif]
+const RAW=[
+[[1],"Massiv sport krasovka","","men",420000,"Qalin tagcharm, to‘q sariq detallar"],
+[[2],"Qora klassik krasovka","","men",390000,"Qora ust, och tagcharm"],
+[[3,8,24,7],"DG logotipli krasovka","Dolce & Gabbana","men",650000,"Bog‘ichli; qora va jigarrang"],
+[[32,4,33],"Platformali kedi","","men",480000,"Oq ust; yashil yoki qora bezak"],
+[[5],"Retro kulrang-qora krasovka","","men",350000,"Retro uslub"],
+[[6],"Qora slip-on","","men",300000,"Bog‘ichsiz, to‘qima ust"],
+[[9],"Pushti bolalar krasovkasi","","kids",250000,"Yengil, oq-pushti"],
+[[10],"Qora-ko‘k yugurish krasovkasi","","men",380000,"Ko‘k chiziqlar"],
+[[11],"Tommy Hilfiger slip-on","Tommy Hilfiger","men",600000,"To‘q ko‘k, rezinkali"],
+[[12],"Nike kulrang-pushti krasovka","Nike","women",580000,"Past profilli retro"],
+[[13],"Oq-qizil sport krasovka","","men",400000,"Qizil tagcharm"],
+[[14],"Ko‘k slip-on","","men",370000,"Bog‘ichsiz, ko‘k"],
+[[15],"Lumberjack oq kedi","Lumberjack","women",450000,"Minimal oq dizayn"],
+[[16],"New Balance oq krasovka","New Balance","men",700000,"Oq, kumush va to‘q ko‘k"],
+[[17,18],"Qora massiv krasovka","","women",430000,"To‘liq qora, qalin tagcharm"],
+[[19],"Qora-oq kedi","","men",320000,"Oq tagcharm"],
+[[20],"Lumberjack qora-ko‘k krasovka","Lumberjack","men",520000,"Faol yurish uchun"],
+[[21],"Qora-yashil krasovka","","men",360000,"Yashil aksentlar"],
+[[22],"Baland kulrang krasovka","","men",550000,"Ilon terisi naqshli"],
+[[23],"Och moviy to‘qima krasovka","","women",390000,"Yengil to‘qima ust"],
+[[25],"To‘q qizil zamsh ko‘rinishli krasovka","","women",500000,"Retro siluet"],
+[[26],"Qora to‘qima krasovka","","men",390000,"To‘liq qora"],
+[[27],"Qora klassik kedi","","men",460000,"Silliq ust"],
+[[28],"Adidas rangli kedi","Adidas","men",620000,"Ko‘k, kulrang, sariq"],
+[[29],"Qora kedi, jigarrang tagcharm","","men",330000,"Kundalik uslub"],
+[[30],"Qora-oq bog‘ichsiz krasovka","","men",370000,"Qalin oq tagcharm"],
+[[31],"Oq-yashil krasovka","","men",360000,"Yashil naqshli"]];
+const PRODUCTS=RAW.map(([img,name,brand,cat,price,desc])=>({id:img[0],img,name,brand,cat,price,desc,sizes:cat==="kids"?[28,29,30,31,32,33,34,35]:[36,37,38,39,40,41,42,43,44,45]}));
+if(typeof module!=="undefined")module.exports=PRODUCTS;
